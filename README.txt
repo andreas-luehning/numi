@@ -1,3 +1,12 @@
+NICHT MEHR WEITERENTWICKELT – NEUE ADRESSE
+------------------------------------------
+Numi ist in die Lernspiele umgezogen:
+   https://andreas-luehning.github.io/lernspiele/numi/
+Diese Version hier bleibt spielbar (auch der Spielstand bleibt erhalten),
+bekommt aber keine neuen Funktionen und keine Fehlerkorrekturen mehr.
+Neue Ideen und Änderungen bitte nur noch in den Lernspielen.
+
+
 NUMI – auf GitHub Pages hosten und starten
 ===========================================
 

@@ -879,7 +879,13 @@ function App() {
       className: "zh-root"
     }, React.createElement(Header, null), React.createElement("main", {
       className: "zh-main"
-    }, React.createElement("div", {
+    }, React.createElement("p", {
+      className: "zh-moved"
+    }, "F\xFCr Erwachsene: Numi wohnt jetzt auch in den Lernspielen \u2013 ", React.createElement("a", {
+      href: "https://andreas-luehning.github.io/lernspiele/numi/",
+      target: "_blank",
+      rel: "noopener"
+    }, "zur neuen Adresse")), React.createElement("div", {
       className: "zh-hero"
     }, React.createElement(Mascot, {
       size: 120
@@ -1284,6 +1290,8 @@ function Styles() {
 .zh-icbtn{border:none;background:#fff;width:46px;height:46px;border-radius:999px;font-size:20px;box-shadow:0 4px 0 #d9d2ec;cursor:pointer}
 .zh-icbtn:active{transform:translateY(3px);box-shadow:0 1px 0 #d9d2ec}
 .zh-main{width:100%;max-width:560px;margin:0 auto;padding:6px 18px 40px;flex:1}
+.zh-moved{margin:0 auto 6px;max-width:440px;text-align:center;font-size:13px;font-weight:700;color:#6b5e8a;background:rgba(255,255,255,.6);border-radius:999px;padding:6px 14px;line-height:1.35}
+.zh-moved a{color:#7C5CDC;text-decoration:underline;white-space:nowrap}
 .zh-hero{text-align:center;padding:6px 0 10px}
 .zh-title{font-family:'Baloo 2';font-weight:800;font-size:44px;margin:6px 0 4px;color:#7C5CDC;text-shadow:0 3px 0 rgba(255,255,255,.7)}
 .zh-tag{font-weight:700;color:#6b5e8a;margin:4px 0 0;font-size:15px}
